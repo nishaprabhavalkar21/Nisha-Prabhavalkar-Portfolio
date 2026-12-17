@@ -9,36 +9,23 @@
 :root{--bg:#090914;--panel:#121225;--panel2:#17172e;--purple:#a78bfa;--pink:#d8b4fe;--text:#f4f1ff;--muted:#b9b3ce;--line:rgba(190,160,255,.18)}
 *{box-sizing:border-box;scroll-behavior:smooth}
 body{margin:0;background:radial-gradient(circle at 80% 0%,#251746 0,transparent 34%),var(--bg);color:var(--text);font-family:Inter,system-ui,-apple-system,Segoe UI,Arial,sans-serif;line-height:1.65}
-a{color:inherit;text-decoration:none}
-.wrap{width:min(1080px,90%);margin:auto}
+a{color:inherit;text-decoration:none}.wrap{width:min(1080px,90%);margin:auto}
 nav{position:sticky;top:0;z-index:5;background:rgba(9,9,20,.88);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
-.navinner{display:flex;align-items:center;justify-content:space-between;min-height:70px}
-.logo{font-weight:800;letter-spacing:.08em;color:var(--pink)}
-.links{display:flex;gap:22px;font-size:.9rem;color:var(--muted)}
-.links a:hover{color:white}
+.navinner{display:flex;align-items:center;justify-content:space-between;min-height:70px}.logo{font-weight:800;letter-spacing:.08em;color:var(--pink)}
+.links{display:flex;gap:22px;font-size:.9rem;color:var(--muted)}.links a:hover{color:white}
 .menu{display:none;background:none;border:1px solid var(--line);color:white;padding:8px 12px;border-radius:9px}
 .hero{padding:105px 0 85px;min-height:570px;display:flex;align-items:center}
 .eyebrow{color:var(--purple);font-weight:700;letter-spacing:.16em;text-transform:uppercase;font-size:.78rem}
 h1{font-size:clamp(2.5rem,7vw,5rem);line-height:1.08;letter-spacing:-.045em;margin:16px 0}
 h1 span,.accent{background:linear-gradient(90deg,#c4b5fd,#e9d5ff);-webkit-background-clip:text;background-clip:text;color:transparent}
-.subtitle{font-size:clamp(1.1rem,2.4vw,1.5rem);color:#ddd3ff;font-weight:600}
-.lead{max-width:690px;color:var(--muted);font-size:1.05rem}
-.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
-.btn{padding:11px 18px;border-radius:12px;border:1px solid var(--line);display:inline-block;font-weight:650}
+.subtitle{font-size:clamp(1.1rem,2.4vw,1.5rem);color:#ddd3ff;font-weight:600}.lead{max-width:690px;color:var(--muted);font-size:1.05rem}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.btn{padding:11px 18px;border-radius:12px;border:1px solid var(--line);display:inline-block;font-weight:650}
 .primary{background:linear-gradient(100deg,#8b5cf6,#a78bfa);color:#100b20;border:0}
-section{padding:68px 0;scroll-margin-top:75px}
-.section-title{font-size:2rem;margin:0 0 8px}
-.section-intro{color:var(--muted);margin:0 0 26px}
-.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
-.card{background:linear-gradient(145deg,rgba(26,24,49,.96),rgba(17,17,35,.96));border:1px solid var(--line);border-radius:18px;padding:23px}
-.card h3{margin:0 0 8px}
-.card p{margin:0;color:var(--muted)}
-.tags{display:flex;flex-wrap:wrap;gap:10px}
+section{padding:68px 0;scroll-margin-top:75px}.section-title{font-size:2rem;margin:0 0 8px}.section-intro{color:var(--muted);margin:0 0 26px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}.card{background:linear-gradient(145deg,rgba(26,24,49,.96),rgba(17,17,35,.96));border:1px solid var(--line);border-radius:18px;padding:23px}
+.card h3{margin:0 0 8px}.card p{margin:0;color:var(--muted)}.tags{display:flex;flex-wrap:wrap;gap:10px}
 .tag{border:1px solid rgba(183,148,255,.25);background:rgba(167,139,250,.09);color:#e5d9ff;border-radius:999px;padding:7px 13px;font-size:.9rem}
-.item{margin-bottom:18px}
-.item:last-child{margin-bottom:0}
-.item small{color:var(--purple);font-weight:700}
-ul.clean{margin:10px 0 0;padding-left:20px;color:var(--muted)}
+.item{margin-bottom:18px}.item:last-child{margin-bottom:0}.item small{color:var(--purple);font-weight:700}
 footer{border-top:1px solid var(--line);padding:28px 0;color:var(--muted);text-align:center}
 @media(max-width:720px){.links{display:none;position:absolute;top:70px;left:0;right:0;padding:18px 5%;background:#111122;flex-direction:column;gap:12px;border-bottom:1px solid var(--line)}.links.open{display:flex}.menu{display:block}.hero{padding:75px 0 55px;min-height:auto}.grid{grid-template-columns:1fr}section{padding:52px 0}}
 </style>
@@ -47,9 +34,8 @@ footer{border-top:1px solid var(--line);padding:28px 0;color:var(--muted);text-a
 <nav><div class="wrap navinner">
 <a class="logo" href="#home">NISHA.</a>
 <button class="menu" aria-label="Toggle menu" onclick="document.querySelector('.links').classList.toggle('open')">Menu</button>
-<div class="links">
-<a href="#about">About</a><a href="#skills">Skills</a><a href="#interests">Cybersecurity</a><a href="#education">Education</a><a href="#activities">Activities</a><a href="#contact">Contact</a>
-</div></div></nav>
+<div class="links"><a href="#about">About</a><a href="#skills">Skills</a><a href="#interests">Cybersecurity</a><a href="#education">Education</a><a href="#activities">Activities</a><a href="#contact">Contact</a></div>
+</div></nav>
 <main>
 <header class="hero wrap" id="home"><div>
 <div class="eyebrow">BSc Information Technology Student</div>
@@ -58,53 +44,23 @@ footer{border-top:1px solid var(--line);padding:28px 0;color:var(--muted);text-a
 <p class="lead">An IT student interested in cybersecurity, ethical hacking, network security and digital safety. I enjoy learning how technology works and how digital systems can be better protected.</p>
 <div class="actions"><a class="btn primary" href="#about">Explore My Portfolio</a><a class="btn" href="#contact">Get in Touch</a></div>
 </div></header>
-
-<section id="about"><div class="wrap">
-<div class="eyebrow">A little about me</div><h2 class="section-title">About Me</h2>
-<div class="card"><p>I am a final-year BSc Information Technology student with an interest in cybersecurity and the ways technology can help keep information and digital systems safe. I am building my knowledge step by step, strengthening my technical foundation and looking forward to learning through practical opportunities.</p></div>
-</div></section>
-
-<section id="skills"><div class="wrap">
-<div class="eyebrow">My foundation</div><h2 class="section-title">Technical Skills</h2>
-<p class="section-intro">Technologies and programming languages I have studied and practised.</p>
-<div class="tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span><span class="tag">Python</span><span class="tag">C++</span><span class="tag">SQL</span></div>
-</div></section>
-
-<section id="interests"><div class="wrap">
-<div class="eyebrow">Areas I want to explore</div><h2 class="section-title">Cybersecurity Interests</h2>
-<p class="section-intro">Topics I am interested in learning more about.</p>
-<div class="grid">
-<div class="card"><h3>Cybersecurity Fundamentals</h3><p>Understanding common digital threats, security principles and ways to protect information.</p></div>
-<div class="card"><h3>Ethical Hacking</h3><p>Learning about authorised security testing and responsible ways to identify weaknesses.</p></div>
-<div class="card"><h3>Network Security</h3><p>Exploring how networks communicate and the basic practices used to help secure them.</p></div>
-<div class="card"><h3>Digital Safety</h3><p>Building awareness of privacy, secure accounts, safe browsing and responsible technology use.</p></div>
-</div>
-</div></section>
-
-<section id="education"><div class="wrap">
-<div class="eyebrow">Academic background</div><h2 class="section-title">Education</h2>
-<div class="card">
-<div class="item"><small>2024 – Present</small><h3>Bachelor of Science in Information Technology (BSc IT)</h3><p>Pune Vidyarthi Griha’s College of Science and Technology</p></div>
-<div class="item"><small>2022 – 2023</small><h3>Higher Secondary Certificate (HSC)</h3></div>
-<div class="item"><small>2020 – 2021</small><h3>Secondary School Certificate (SSC)</h3></div>
-</div>
-</div></section>
-
-<section id="activities"><div class="wrap">
-<div class="eyebrow">Beyond academics</div><h2 class="section-title">Activities & Personal Strengths</h2>
-<div class="grid">
-<div class="card"><h3>NCC – Army Wing</h3><p>Participation in the Army Wing of the National Cadet Corps, developing discipline, teamwork and a sense of responsibility.</p></div>
-<div class="card"><h3>Personal Strengths</h3><p>Willingness to learn, adaptability, teamwork, time management and a responsible approach to tasks.</p></div>
-</div>
-</div></section>
-
+<section id="about"><div class="wrap"><div class="eyebrow">A little about me</div><h2 class="section-title">About Me</h2><div class="card"><p>I am a final-year BSc Information Technology student with an interest in cybersecurity and the ways technology can help keep information and digital systems safe. I am building my knowledge step by step, strengthening my technical foundation and looking forward to learning through practical opportunities.</p></div></div></section>
+<section id="skills"><div class="wrap"><div class="eyebrow">My foundation</div><h2 class="section-title">Technical Skills</h2><p class="section-intro">Technologies and programming languages I have studied and practised.</p><div class="tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span><span class="tag">Python</span><span class="tag">C++</span><span class="tag">SQL</span></div></div></section>
+<section id="interests"><div class="wrap"><div class="eyebrow">Areas I want to explore</div><h2 class="section-title">Cybersecurity Interests</h2><p class="section-intro">Topics I am interested in learning more about.</p><div class="grid"><div class="card"><h3>Cybersecurity Fundamentals</h3><p>Understanding common digital threats, security principles and ways to protect information.</p></div><div class="card"><h3>Ethical Hacking</h3><p>Learning about authorised security testing and responsible ways to identify weaknesses.</p></div><div class="card"><h3>Network Security</h3><p>Exploring how networks communicate and the basic practices used to help secure them.</p></div><div class="card"><h3>Digital Safety</h3><p>Building awareness of privacy, secure accounts, safe browsing and responsible technology use.</p></div></div></div></section>
+<section id="education"><div class="wrap"><div class="eyebrow">Academic background</div><h2 class="section-title">Education</h2><div class="card"><div class="item"><small>2024 – Present</small><h3>Bachelor of Science in Information Technology (BSc IT)</h3><p>Pune Vidyarthi Griha’s College of Science and Technology</p></div><div class="item"><small>2022 – 2023</small><h3>Higher Secondary Certificate (HSC)</h3></div><div class="item"><small>2020 – 2021</small><h3>Secondary School Certificate (SSC)</h3></div></div></div></section>
+<section id="activities"><div class="wrap"><div class="eyebrow">Beyond academics</div><h2 class="section-title">Activities &amp; Personal Strengths</h2><div class="grid"><div class="card"><h3>NCC – Army Wing</h3><p>Participation in the Army Wing of the National Cadet Corps, developing discipline, teamwork and a sense of responsibility.</p></div><div class="card"><h3>Personal Strengths</h3><p>Willingness to learn, adaptability, teamwork, time management and a responsible approach to tasks.</p></div></div></div></section>
 <section id="contact"><div class="wrap">
 <div class="eyebrow">Let's connect</div><h2 class="section-title">Contact</h2>
-<div class="card"><p>I am interested in learning opportunities, beginner-friendly cybersecurity experiences and internships where I can develop my skills.</p><p style="margin-top:12px">Add your email address and professional profile links here when you are ready to share them.</p></div>
-</div></section>
+<div class="card"><p>I am interested in learning opportunities, beginner-friendly cybersecurity experiences and internships where I can develop my skills. Feel free to connect with me.</p>
+<div class="actions">
+<a class="btn primary" href="mailto:nishaprabhavalkar21@gmail.com">Email Me</a>
+<a class="btn" href="https://www.linkedin.com/in/nisha-prabhavalkar-0675b9456/" target="_blank" rel="noopener noreferrer">Connect on LinkedIn</a>
+<a class="btn" href="https://www.instagram.com/_niisha.prabhavalkar77/" target="_blank" rel="noopener noreferrer">Instagram</a>
+</div>
+<p style="margin-top:16px;color:var(--muted)">Email: <a href="mailto:nishaprabhavalkar21@gmail.com">nishaprabhavalkar21@gmail.com</a></p>
+</div></div></section>
 </main>
 <footer><div class="wrap">© 2026 Nisha Dinesh Prabhavalkar · Personal Portfolio</div></footer>
-<script>
-document.querySelectorAll('.links a').forEach(a=>a.addEventListener('click',()=>document.querySelector('.links').classList.remove('open')));
-</script>
+<script>document.querySelectorAll('.links a').forEach(a=>a.addEventListener('click',()=>document.querySelector('.links').classList.remove('open')));</script>
 </body></html>
+
