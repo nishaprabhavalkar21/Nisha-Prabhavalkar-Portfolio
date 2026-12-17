@@ -8,17 +8,18 @@
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css">
+<link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
 
 <style>
 :root {
-  --bg: #090714;
-  --panel: #151126;
+  --bg: #130e20;
+  --panel: #1e1630;
+  --panel-light: #291e3d;
   --purple: #a78bfa;
-  --pink: #f0abfc;
-  --white: #f8f5ff;
-  --muted: #aaa3bd;
-  --line: rgba(255,255,255,.1);
+  --pink: #e9a8ef;
+  --white: #faf7ff;
+  --muted: #b5acc7;
+  --line: rgba(192,160,255,.14);
 }
 
 * {
@@ -41,16 +42,16 @@ body::before {
   inset: 0;
   z-index: -2;
   background:
-    radial-gradient(circle at 15% 15%, rgba(126,87,194,.2), transparent 30%),
-    radial-gradient(circle at 85% 45%, rgba(192,90,220,.13), transparent 30%),
+    radial-gradient(circle at 15% 15%, rgba(139,92,246,.22), transparent 35%),
+    radial-gradient(circle at 85% 45%, rgba(217,130,230,.13), transparent 35%),
     linear-gradient(rgba(255,255,255,.025) 1px, transparent 1px),
     linear-gradient(90deg, rgba(255,255,255,.025) 1px, transparent 1px);
   background-size: auto, auto, 45px 45px, 45px 45px;
 }
 
 a {
-  text-decoration: none;
   color: inherit;
+  text-decoration: none;
 }
 
 .container {
@@ -97,7 +98,7 @@ header {
   left: 0;
   width: 100%;
   z-index: 1000;
-  background: rgba(9,7,20,.82);
+  background: rgba(19,14,32,.92);
   backdrop-filter: blur(18px);
   border-bottom: 1px solid var(--line);
 }
@@ -128,7 +129,7 @@ nav {
 }
 
 .nav-links a {
-  color: #d2cde0;
+  color: #d2c8e2;
   font-size: 14px;
   transition: .3s;
 }
@@ -139,7 +140,7 @@ nav {
 
 .nav-contact {
   padding: 11px 20px;
-  border: 1px solid rgba(192,132,252,.55);
+  border: 1px solid rgba(192,160,255,.45);
   border-radius: 30px;
   color: var(--pink) !important;
 }
@@ -147,7 +148,6 @@ nav {
 .menu-btn {
   display: none;
   font-size: 30px;
-  color: white;
   cursor: pointer;
 }
 
@@ -158,7 +158,6 @@ nav {
   display: flex;
   align-items: center;
   padding-top: 110px;
-  position: relative;
 }
 
 .hero-grid {
@@ -174,9 +173,9 @@ nav {
   gap: 9px;
   padding: 9px 15px;
   border: 1px solid rgba(167,139,250,.35);
-  background: rgba(167,139,250,.08);
+  background: rgba(167,139,250,.10);
   border-radius: 30px;
-  color: #d8c9ff;
+  color: #ded0ff;
   font-size: 12px;
   margin-bottom: 27px;
 }
@@ -197,8 +196,8 @@ nav {
   margin-bottom: 22px;
 }
 
-.hero h1 .gradient {
-  background: linear-gradient(100deg, #c4b5fd, #e879f9, #f9a8d4);
+.gradient {
+  background: linear-gradient(100deg, #c4b5fd, #e9a8ef, #f5b5d8);
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
@@ -206,7 +205,7 @@ nav {
 
 .hero h2 {
   font-size: 20px;
-  color: #ddd5ee;
+  color: #e2d8f2;
   font-weight: 500;
   margin-bottom: 17px;
 }
@@ -237,19 +236,20 @@ nav {
 }
 
 .btn-primary {
-  color: #160d26;
-  background: linear-gradient(100deg, #c4b5fd, #f0abfc);
-  box-shadow: 0 8px 30px rgba(192,132,252,.22);
+  color: #21132f;
+  background: linear-gradient(100deg, #bba5ff, #e9a8ef);
+  box-shadow: 0 8px 30px rgba(167,139,250,.2);
 }
 
 .btn-outline {
-  border: 1px solid rgba(255,255,255,.2);
+  border: 1px solid rgba(220,195,255,.25);
   color: white;
+  background: rgba(255,255,255,.025);
 }
 
 .btn:hover {
   transform: translateY(-4px);
-  box-shadow: 0 12px 35px rgba(192,132,252,.3);
+  box-shadow: 0 12px 35px rgba(192,132,252,.25);
 }
 
 .hero-socials {
@@ -272,7 +272,7 @@ nav {
 
 .hero-socials a:hover {
   background: var(--purple);
-  color: #10091e;
+  color: #21132f;
   transform: translateY(-4px);
 }
 
@@ -282,17 +282,17 @@ nav {
   display: flex;
   justify-content: center;
   align-items: center;
-  position: relative;
 }
 
 .orbit {
   width: min(340px, 75vw);
   aspect-ratio: 1;
-  border: 1px solid rgba(192,132,252,.35);
+  border: 1px solid rgba(192,160,255,.38);
   border-radius: 50%;
   display: grid;
   place-items: center;
   position: relative;
+  background: radial-gradient(circle, rgba(139,92,246,.12), transparent 70%);
   box-shadow: 0 0 80px rgba(168,85,247,.12), inset 0 0 60px rgba(168,85,247,.08);
   animation: float 5s ease-in-out infinite;
 }
@@ -301,17 +301,12 @@ nav {
 .orbit::after {
   content: "";
   position: absolute;
-  border: 1px solid rgba(240,171,252,.2);
+  border: 1px solid rgba(233,168,239,.2);
   border-radius: 50%;
 }
 
-.orbit::before {
-  inset: 25px;
-}
-
-.orbit::after {
-  inset: 55px;
-}
+.orbit::before { inset: 25px; }
+.orbit::after { inset: 55px; }
 
 .initials {
   width: 180px;
@@ -322,11 +317,11 @@ nav {
   font-family: 'Outfit', sans-serif;
   font-size: 65px;
   font-weight: 800;
-  background: linear-gradient(145deg, #30204d, #130e25);
-  border: 1px solid rgba(240,171,252,.5);
-  color: #e9d5ff;
+  background: linear-gradient(145deg, #493365, #251a3a);
+  border: 1px solid rgba(233,168,239,.5);
+  color: #eadcff;
   text-shadow: 0 0 25px #c084fc;
-  box-shadow: 0 0 60px rgba(192,132,252,.25);
+  box-shadow: 0 0 60px rgba(192,132,252,.22);
   z-index: 2;
 }
 
@@ -335,8 +330,8 @@ nav {
   width: 48px;
   height: 48px;
   border-radius: 15px;
-  background: #211735;
-  border: 1px solid rgba(192,132,252,.35);
+  background: #302244;
+  border: 1px solid rgba(192,132,252,.4);
   display: grid;
   place-items: center;
   color: #e9b7ff;
@@ -366,14 +361,14 @@ nav {
   min-height: 300px;
   border: 1px solid rgba(192,132,252,.25);
   border-radius: 28px;
-  background: linear-gradient(145deg, #211735, #100c1d);
+  background: linear-gradient(145deg, #302346, #1b142b);
   display: flex;
   flex-direction: column;
   justify-content: center;
   align-items: center;
   text-align: center;
   padding: 35px;
-  box-shadow: 0 20px 70px rgba(0,0,0,.2);
+  box-shadow: 0 20px 70px rgba(0,0,0,.15);
 }
 
 .about-monogram {
@@ -381,7 +376,7 @@ nav {
   font-size: 90px;
   font-weight: 800;
   line-height: 1;
-  background: linear-gradient(120deg, #c4b5fd, #f0abfc);
+  background: linear-gradient(120deg, #c4b5fd, #e9a8ef);
   color: transparent;
   -webkit-background-clip: text;
   background-clip: text;
@@ -410,7 +405,7 @@ nav {
 .info-item {
   padding: 15px;
   border: 1px solid var(--line);
-  background: rgba(255,255,255,.025);
+  background: rgba(255,255,255,.035);
   border-radius: 13px;
 }
 
@@ -428,7 +423,7 @@ nav {
 /* SKILLS */
 
 .skills {
-  background: rgba(255,255,255,.015);
+  background: rgba(49,34,72,.22);
   border-top: 1px solid var(--line);
   border-bottom: 1px solid var(--line);
 }
@@ -441,9 +436,9 @@ nav {
 
 .skill-card {
   padding: 26px 19px;
-  border: 1px solid var(--line);
+  border: 1px solid rgba(192,160,255,.16);
   border-radius: 18px;
-  background: linear-gradient(145deg, rgba(37,27,59,.8), rgba(17,13,30,.9));
+  background: linear-gradient(145deg, #2b2040, #1c152d);
   transition: .35s;
   min-height: 150px;
 }
@@ -451,7 +446,7 @@ nav {
 .skill-card:hover {
   transform: translateY(-8px);
   border-color: rgba(240,171,252,.65);
-  box-shadow: 0 15px 35px rgba(168,85,247,.13);
+  box-shadow: 0 15px 35px rgba(168,85,247,.15);
 }
 
 .skill-card i {
@@ -480,7 +475,7 @@ nav {
   align-items: center;
   gap: 20px;
   padding: 25px;
-  background: var(--panel);
+  background: #241a36;
   border: 1px solid var(--line);
   border-radius: 18px;
   transition: .3s;
@@ -504,7 +499,7 @@ nav {
 /* EDUCATION */
 
 .education {
-  background: rgba(255,255,255,.015);
+  background: rgba(49,34,72,.22);
   border-top: 1px solid var(--line);
 }
 
@@ -556,7 +551,7 @@ nav {
   padding: 40px;
   border: 1px solid rgba(192,132,252,.3);
   border-radius: 24px;
-  background: linear-gradient(120deg, #211735, #100c1d);
+  background: linear-gradient(120deg, #302346, #1d152e);
   display: flex;
   gap: 25px;
   align-items: center;
@@ -602,7 +597,7 @@ nav {
   padding: 45px 30px;
   border: 1px solid rgba(192,132,252,.3);
   border-radius: 25px;
-  background: linear-gradient(145deg, #211735, #100c1d);
+  background: linear-gradient(145deg, #302346, #1d152e);
 }
 
 .contact-box h3 {
@@ -633,7 +628,7 @@ nav {
 
 .contact-links a:hover {
   background: var(--purple);
-  color: #160d26;
+  color: #21132f;
 }
 
 footer {
@@ -642,13 +637,14 @@ footer {
   text-align: center;
   color: var(--muted);
   font-size: 13px;
+  background: #171027;
 }
 
 footer span {
   color: var(--pink);
 }
 
-/* REVEAL */
+/* SCROLL ANIMATION */
 
 .reveal {
   opacity: 0;
@@ -661,7 +657,7 @@ footer span {
   transform: translateY(0);
 }
 
-/* RESPONSIVE */
+/* MOBILE */
 
 @media(max-width: 850px) {
   .hero-grid,
@@ -701,7 +697,7 @@ footer span {
     align-items: stretch;
     gap: 0;
     padding: 12px 5% 22px;
-    background: #100c1d;
+    background: #1b142b;
     border-bottom: 1px solid var(--line);
   }
 
@@ -761,10 +757,6 @@ footer span {
 @media(max-width: 380px) {
   .hero h1 {
     font-size: 45px;
-  }
-
-  .skills-grid {
-    grid-template-columns: 1fr 1fr;
   }
 }
 </style>
@@ -988,9 +980,7 @@ footer span {
   <div class="container">
     <div class="section-tag">My journey</div>
     <h2 class="section-title">Education & <span>Growth.</span></h2>
-    <p class="section-intro">
-      My academic journey so far.
-    </p>
+    <p class="section-intro">My academic journey so far.</p>
 
     <div class="timeline">
 
