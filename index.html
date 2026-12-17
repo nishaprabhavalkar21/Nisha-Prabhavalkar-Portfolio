@@ -4,102 +4,52 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Nisha Prabhavalkar | Portfolio</title>
+<title>Nisha Dinesh Prabhavalkar | Portfolio</title>
 <style>
-:root {
-  --bg:#0d0918;
-  --card:#1b132c;
-  --purple:#a879ff;
-  --pink:#e1a0ff;
-  --text:#f7f1ff;
-  --muted:#b9accd;
-}
-*{box-sizing:border-box;scroll-behavior:smooth}
-body{
- margin:0;font-family:Arial,sans-serif;
- background:radial-gradient(circle at 15% 5%,#39205b,transparent 35%),var(--bg);
- color:var(--text);line-height:1.7;
-}
+:root{--bg:#0b0715;--card:#191128;--purple:#ad7aff;--pink:#e2aaff;--muted:#c5b8d8}
+*{box-sizing:border-box;margin:0;padding:0;scroll-behavior:smooth}
+body{font-family:Arial,sans-serif;background:radial-gradient(ellipse at 15% 5%,#352052,transparent 35%),var(--bg);color:#fff;line-height:1.7}
 .wrap{width:90%;max-width:1100px;margin:auto}
-nav{
- position:sticky;top:0;z-index:10;
- background:#100b20eF;backdrop-filter:blur(15px);
- border-bottom:1px solid #a879ff33;padding:16px 0;
-}
+nav{position:sticky;top:0;z-index:10;background:#100b20ed;backdrop-filter:blur(15px);border-bottom:1px solid #a879ff44;padding:16px 0}
 .nav{display:flex;justify-content:space-between;align-items:center;gap:15px}
-.logo{font-size:25px;font-weight:bold;color:var(--pink)}
-nav a{color:var(--muted);text-decoration:none;margin-left:15px;font-size:14px}
+.logo{font-size:28px;font-weight:900;color:var(--pink)}
+nav a{color:#ddd0ee;text-decoration:none;margin-left:13px;font-size:14px}
 nav a:hover{color:var(--pink)}
-.hero{
- min-height:570px;display:flex;align-items:center;
- padding:75px 0;
-}
-.tag{
- display:inline-block;padding:8px 16px;border-radius:30px;
- background:#291747;border:1px solid #a879ff66;color:#decaff;
-}
-h1{font-size:clamp(42px,7vw,75px);line-height:1.1;margin:22px 0}
-.gradient{
- background:linear-gradient(90deg,#fff,#bd91ff,#f0baff);
- -webkit-background-clip:text;color:transparent;
-}
+.hero{min-height:590px;display:flex;align-items:center;padding:75px 0}
+.tag{display:inline-block;padding:8px 17px;border-radius:30px;background:#291747;border:1px solid #a879ff66;color:#decaff}
+.hero h1{font-size:clamp(38px,8vw,76px);line-height:1.12;margin:25px 0}
+.hero h1 span{display:block;font-size:1.2em;letter-spacing:3px;background:linear-gradient(90deg,#fff,#bd91ff,#e1a0ff);-webkit-background-clip:text;color:transparent}
+.hero h1 small{display:block;font-size:clamp(17px,4vw,27px);letter-spacing:2px;color:#d8baff;margin-top:12px}
+.hero p{max-width:620px;font-size:18px;color:var(--muted)}
+.btn{display:inline-block;padding:12px 22px;margin:14px 9px 0 0;border:1px solid #a970ff77;border-radius:12px;color:white;text-decoration:none;transition:.3s}
+.primary{background:linear-gradient(120deg,#8e5ce5,#c28aff);color:#160c25;font-weight:bold}
+.btn:hover{transform:translateY(-5px);box-shadow:0 8px 25px #a970ff55}
+section{padding:75px 0}
+.eyebrow{color:var(--pink);text-transform:uppercase;letter-spacing:3px;font-size:13px}
+h2{font-size:36px;margin:8px 0 28px}
+.card{background:linear-gradient(145deg,#251738,#151020);border:1px solid #a970ff44;border-radius:22px;padding:27px;transition:.3s}
+.card:hover{transform:translateY(-5px);border-color:#d5aaff;box-shadow:0 12px 35px #8e5ce522}
 p{color:var(--muted)}
-.hero p{max-width:620px;font-size:18px}
-.btn{
- display:inline-block;padding:12px 21px;border-radius:12px;
- text-decoration:none;margin:12px 8px 0 0;
- border:1px solid #a879ff66;color:var(--text);
- transition:.3s;
-}
-.primary{
- background:linear-gradient(110deg,#8e5ce5,#bd83f5);
- color:#170d28;font-weight:bold;
-}
-.btn:hover{transform:translateY(-4px);box-shadow:0 8px 25px #a879ff55}
-section{padding:65px 0}
-.eyebrow{color:var(--pink);letter-spacing:2px;text-transform:uppercase;font-size:13px}
-h2{font-size:35px;margin:5px 0 25px}
-.card{
- background:linear-gradient(145deg,#26183b99,#140e22dd);
- border:1px solid #a879ff44;border-radius:22px;
- padding:27px;backdrop-filter:blur(12px);
- box-shadow:0 15px 40px #0003;
- transition:.3s;
-}
-.card:hover{transform:translateY(-5px);border-color:#c69aff}
-.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
 .skill{text-align:center}
-.skill .icon{font-size:34px;color:var(--pink)}
-.skill h3{margin:8px 0 0}
-.timeline{border-left:2px solid var(--purple);padding-left:25px}
-.event{margin-bottom:25px;position:relative}
-.event:before{
- content:"";position:absolute;left:-32px;top:8px;
- width:12px;height:12px;border-radius:50%;
- background:var(--pink);box-shadow:0 0 15px var(--purple);
-}
-.event h3{margin:0}
+.skill .icon{font-size:35px;color:var(--pink)}
+.skill h3{margin:10px 0 5px}
+.timeline{border-left:2px solid var(--purple);padding-left:27px}
+.event{margin-bottom:28px;position:relative}
+.event:before{content:"";position:absolute;left:-34px;top:9px;height:12px;width:12px;border-radius:50%;background:var(--pink);box-shadow:0 0 15px var(--purple)}
+.event h3{margin:4px 0}
 .event small{color:var(--pink)}
-.tags{display:flex;flex-wrap:wrap;gap:10px}
-.tag2{
- background:#a879ff18;border:1px solid #a879ff55;
- color:#decaff;padding:8px 14px;border-radius:25px;
-}
+.tags{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px}
+.tag2{padding:9px 15px;border-radius:25px;background:#a970ff1c;border:1px solid #a970ff66;color:#e2caff}
 .contact{text-align:center;padding:45px 20px}
-footer{text-align:center;padding:25px;border-top:1px solid #a879ff33;color:var(--muted)}
-@media(max-width:700px){
- .grid{grid-template-columns:repeat(2,1fr)}
- .nav{flex-direction:column}
- nav a{margin:0 6px}
- .hero{min-height:480px}
-}
-@media(max-width:450px){
- .grid{grid-template-columns:1fr}
- h2{font-size:29px}
-}
+.contact-links{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-top:22px}
+footer{text-align:center;padding:25px;border-top:1px solid #a970ff44;color:var(--muted)}
+@media(max-width:700px){.grid{grid-template-columns:repeat(2,1fr)}.nav{flex-direction:column}nav a{margin:0 6px}}
+@media(max-width:450px){.grid{grid-template-columns:1fr}h2{font-size:29px}.hero h1 span{letter-spacing:1px}}
 </style>
 </head>
 <body>
+
 <nav>
 <div class="wrap nav">
 <div class="logo">NP.</div>
@@ -107,16 +57,17 @@ footer{text-align:center;padding:25px;border-top:1px solid #a879ff33;color:var(-
 <a href="#about">About</a>
 <a href="#skills">Skills</a>
 <a href="#education">Education</a>
-<a href="#activities">NCC</a>
+<a href="#ncc">NCC</a>
 <a href="#contact">Contact</a>
 </div>
 </div>
 </nav>
+
 <header class="wrap hero">
 <div>
 <span class="tag">✦ BSc IT Student | Cybersecurity Enthusiast</span>
-<h1>Hi, I'm<br><span class="gradient">Nisha Prabhavalkar.</span></h1>
-<p>Curious mind. Creative problem solver. Future-ready tech professional. Passionate about technology, programming and exploring cybersecurity.</p>
+<h1>Hi, I'm <span>NISHA</span><small>DINESH PRABHAVALKAR</small></h1>
+<p>Curious mind. Creative problem solver. Future-ready tech professional. Passionate about technology, web development and exploring cybersecurity.</p>
 <a class="btn primary" href="#contact">Let's Connect ↗</a>
 <a class="btn" href="#about">Explore More ↓</a>
 </div>
@@ -140,8 +91,7 @@ footer{text-align:center;padding:25px;border-top:1px solid #a879ff33;color:var(-
 <div class="card skill"><div class="icon">⌨</div><h3>HTML</h3><p>Web structure</p></div>
 <div class="card skill"><div class="icon">✧</div><h3>CSS</h3><p>Web styling</p></div>
 <div class="card skill"><div class="icon">⟨/⟩</div><h3>JavaScript</h3><p>Interactive websites</p></div>
-<div class="card skill"><div class="icon">🐍</div><h3>Python</h3><p>Programming</p></div>
-<div class="card skill"><div class="icon">C+</div><h3>C++</h3><p>Object-oriented programming</p></div>
+<div class="card skill"><div class="icon">C++</div><h3>C++</h3><p>Programming fundamentals</p></div>
 <div class="card skill"><div class="icon">▤</div><h3>SQL</h3><p>Database management</p></div>
 </div>
 </div>
@@ -169,31 +119,21 @@ footer{text-align:center;padding:25px;border-top:1px solid #a879ff33;color:var(-
 <div class="eyebrow">My learning journey</div>
 <h2>Education</h2>
 <div class="card timeline">
-<div class="event">
-<small>2024 – Present</small>
-<h3>BSc Information Technology</h3>
-<p>Pune Vidyarthi Griha’s College of Science and Technology</p>
-</div>
-<div class="event">
-<small>2022 – 2023</small>
-<h3>Higher Secondary Certificate (HSC)</h3>
-</div>
-<div class="event">
-<small>2020 – 2021</small>
-<h3>Secondary School Certificate (SSC)</h3>
-</div>
+<div class="event"><small>2024 – Present</small><h3>BSc Information Technology</h3><p>Pune Vidyarthi Griha’s College of Science and Technology</p></div>
+<div class="event"><small>2022 – 2023</small><h3>Higher Secondary Certificate (HSC)</h3></div>
+<div class="event"><small>2020 – 2021</small><h3>Secondary School Certificate (SSC)</h3></div>
 </div>
 </div>
 </section>
 
-<section id="activities">
+<section id="ncc">
 <div class="wrap">
 <div class="eyebrow">Beyond academics</div>
 <h2>Activities & Strengths</h2>
 <div class="card">
 <h3>✦ NCC – Army Wing</h3>
 <p>My NCC experience has helped me build discipline, teamwork, confidence and responsibility.</p>
-<h3>✦ Personal Strengths</h3>
+<h3 style="margin-top:18px">✦ Personal Strengths</h3>
 <p>Quick learner, dedicated, curious and always ready to improve.</p>
 </div>
 </div>
@@ -203,16 +143,21 @@ footer{text-align:center;padding:25px;border-top:1px solid #a879ff33;color:var(-
 <div class="wrap">
 <div class="card contact">
 <div class="eyebrow">Let's connect</div>
-<h2>Have an opportunity in mind?</h2>
-<p>I'm interested in internships, learning opportunities and beginner-friendly cybersecurity experiences.</p>
-<a class="btn primary" href="mailto:nishaprabhavalkar21@gmail.com">✉ Email Me</a>
-<a class="btn" href="https://www.linkedin.com/in/nisha-prabhavalkar-0675b9456/" target="_blank">LinkedIn ↗</a>
-<a class="btn" href="https://www.instagram.com/_niisha.prabhavalkar77/" target="_blank">Instagram ↗</a>
-<p>nishaprabhavalkar21@gmail.com</p>
+<h2>Get In Touch</h2>
+<p>I'm open to learning opportunities, internships and professional connections.</p>
+<div class="contact-links">
+<a class="btn primary" href="mailto:nishaprabhavalkar21@gmail.com">Email Me ↗</a>
+<a class="btn" href="https://www.linkedin.com/in/nisha-prabhavalkar-0675b9456/" target="_blank" rel="noopener">LinkedIn ↗</a>
+<a class="btn" href="https://www.instagram.com/_niisha.prabhavalkar77/" target="_blank" rel="noopener">Instagram ↗</a>
+</div>
+<p style="margin-top:20px">nishaprabhavalkar21@gmail.com</p>
 </div>
 </div>
 </section>
 
-<footer>© 2026 Nisha Dinesh Prabhavalkar | Made with 💜</footer>
+<footer>
+<p>© 2026 Nisha Dinesh Prabhavalkar. Made with passion 💜</p>
+</footer>
+
 </body>
 </html>
